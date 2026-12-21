@@ -40,6 +40,18 @@ A macOS-first exploration of Bluetooth interoperability and custom gesture capab
 
 **Stack:** Swift · macOS · Bluetooth · PacketLogger
 
+## Selected private projects
+
+### Enterprise DBA Lab
+
+SQL Server administration lab focused on database recovery, security, monitoring and incident management.
+
+### Chicago Open-Air Data Pipeline
+
+Data engineering pipeline focused on data ingestion, transformation and quality validation.
+
+*Portfolio summaries only. Both repositories and their source code remain private.*
+
 ## Technical focus
 
 | Area | Technologies & interests |
